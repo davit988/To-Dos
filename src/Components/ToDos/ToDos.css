@@ -1,0 +1,31 @@
+li {
+  width: 400px;
+  padding: 15px;
+  border: 4px ridge purple;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  color: purple;
+  box-shadow: 0 0 15px purple;
+}
+
+.removex {
+  background: transparent;
+  border: 2px ridge purple;
+  padding: 3px 8px;
+  border-radius: 10px;
+  color: purple;
+  cursor: pointer;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+li input {
+  accent-color: purple;
+  cursor: pointer;
+}

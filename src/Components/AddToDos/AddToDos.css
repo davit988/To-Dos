@@ -1,0 +1,26 @@
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+section input {
+  width: 100%;
+  padding: 5px;
+  background: transparent;
+  border: 3px ridge purple;
+  border-radius: 25px;
+  color: purple;
+}
+
+section button {
+  width: 100%;
+  border: 3px ridge purple;
+  background: transparent;
+  border-radius: 25px;
+  color: purple;
+  font-size: 30px;
+  cursor: pointer;
+}
